@@ -6,7 +6,7 @@ const port = 3000
 
 //defines routes
 app.get('/', (req, res) => {
-  res.send('Hello World!')
+  res.send('hello arpita')
 })
 
 app.get('/about', (req, res) => {
